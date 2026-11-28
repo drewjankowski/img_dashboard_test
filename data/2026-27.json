@@ -138,6 +138,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p001",
+   "team": "Texas Christian",
+   "game": 9,
+   "opp": "Georgia Tech",
+   "result": "W 75-66",
+   "mp": 31,
+   "pts": 14,
+   "orb": 1,
+   "drb": 8,
+   "ast": 1,
+   "stl": 0,
+   "tov": 2,
+   "fg": 6,
+   "fga": 10,
+   "source": "scraper"
+  },
+  {
    "player_id": "p002",
    "team": "Connecticut",
    "game": 1,
@@ -376,6 +393,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p003",
+   "team": "Louisville",
+   "game": 10,
+   "opp": "Akron",
+   "result": "W 92-48",
+   "mp": 9,
+   "pts": 0,
+   "orb": 0,
+   "drb": 1,
+   "ast": 1,
+   "stl": 1,
+   "tov": 0,
+   "fg": 0,
+   "fga": 2,
+   "source": "scraper"
+  },
+  {
    "player_id": "p005",
    "team": "West Virginia",
    "game": 1,
@@ -559,6 +593,23 @@
    "stl": 0,
    "tov": 1,
    "fg": 2,
+   "fga": 3,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p006",
+   "team": "Illinois",
+   "game": 5,
+   "opp": "Marquette",
+   "result": "W 88-61",
+   "mp": 9,
+   "pts": 1,
+   "orb": 0,
+   "drb": 0,
+   "ast": 0,
+   "stl": 0,
+   "tov": 3,
+   "fg": 0,
    "fga": 3,
    "source": "scraper"
   },
