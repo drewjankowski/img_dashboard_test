@@ -155,6 +155,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p001",
+   "team": "Texas Christian",
+   "game": 10,
+   "opp": "Mississippi State",
+   "result": "W 89-74",
+   "mp": 27,
+   "pts": 18,
+   "orb": 3,
+   "drb": 7,
+   "ast": 1,
+   "stl": 0,
+   "tov": 3,
+   "fg": 5,
+   "fga": 12,
+   "source": "scraper"
+  },
+  {
    "player_id": "p002",
    "team": "Connecticut",
    "game": 1,
@@ -237,6 +254,23 @@
    "tov": 2,
    "fg": 1,
    "fga": 5,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p002",
+   "team": "Connecticut",
+   "game": 6,
+   "opp": "Duke",
+   "result": "W 65-48",
+   "mp": 1,
+   "pts": 0,
+   "orb": 0,
+   "drb": 0,
+   "ast": 0,
+   "stl": 0,
+   "tov": 0,
+   "fg": 0,
+   "fga": 0,
    "source": "scraper"
   },
   {
@@ -716,6 +750,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p011",
+   "team": "South Carolina",
+   "game": 7,
+   "opp": "Tennessee State",
+   "result": "W 119-38",
+   "mp": 8,
+   "pts": 4,
+   "orb": 0,
+   "drb": 0,
+   "ast": 1,
+   "stl": 0,
+   "tov": 1,
+   "fg": 2,
+   "fga": 2,
+   "source": "scraper"
+  },
+  {
    "player_id": "p012",
    "team": "Norfolk State",
    "game": 1,
@@ -1155,6 +1206,23 @@
    "tov": 1,
    "fg": 4,
    "fga": 5,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p021",
+   "team": "Dartmouth",
+   "game": 2,
+   "opp": "St. Joseph's\u2013Brk",
+   "result": "W 101-44",
+   "mp": 13,
+   "pts": 0,
+   "orb": 0,
+   "drb": 2,
+   "ast": 0,
+   "stl": 0,
+   "tov": 1,
+   "fg": 0,
+   "fga": 1,
    "source": "scraper"
   }
  ]
