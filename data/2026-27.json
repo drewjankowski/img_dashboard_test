@@ -580,6 +580,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p005",
+   "team": "West Virginia",
+   "game": 8,
+   "opp": "Coppin State",
+   "result": "W 82-30",
+   "mp": 18,
+   "pts": 5,
+   "orb": 3,
+   "drb": 1,
+   "ast": 1,
+   "stl": 1,
+   "tov": 0,
+   "fg": 2,
+   "fga": 8,
+   "source": "scraper"
+  },
+  {
    "player_id": "p006",
    "team": "Illinois",
    "game": 1,
@@ -1274,6 +1291,23 @@
    "tov": 1,
    "fg": 0,
    "fga": 2,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p015",
+   "team": "Denver",
+   "game": 7,
+   "opp": "Colo. Christian",
+   "result": "W 87-46",
+   "mp": 26,
+   "pts": 18,
+   "orb": 2,
+   "drb": 3,
+   "ast": 7,
+   "stl": 4,
+   "tov": 1,
+   "fg": 7,
+   "fga": 8,
    "source": "scraper"
   },
   {
