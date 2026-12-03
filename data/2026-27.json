@@ -274,6 +274,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p002",
+   "team": "Connecticut",
+   "game": 7,
+   "opp": "UNLV",
+   "result": "W 91-57",
+   "mp": 21,
+   "pts": 4,
+   "orb": 1,
+   "drb": 0,
+   "ast": 2,
+   "stl": 1,
+   "tov": 1,
+   "fg": 1,
+   "fga": 4,
+   "source": "scraper"
+  },
+  {
    "player_id": "p003",
    "team": "Louisville",
    "game": 1,
@@ -988,6 +1005,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p012",
+   "team": "Norfolk State",
+   "game": 10,
+   "opp": "Iowa State",
+   "result": "L 36-87",
+   "mp": 28,
+   "pts": 5,
+   "orb": 0,
+   "drb": 1,
+   "ast": 3,
+   "stl": 3,
+   "tov": 1,
+   "fg": 2,
+   "fga": 10,
+   "source": "scraper"
+  },
+  {
    "player_id": "p013",
    "team": "Texas",
    "game": 1,
@@ -1121,6 +1155,23 @@
    "tov": 1,
    "fg": 3,
    "fga": 4,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p013",
+   "team": "Texas",
+   "game": 9,
+   "opp": "Louisville",
+   "result": "W 84-72",
+   "mp": 8,
+   "pts": 0,
+   "orb": 0,
+   "drb": 0,
+   "ast": 0,
+   "stl": 0,
+   "tov": 0,
+   "fg": 0,
+   "fga": 0,
    "source": "scraper"
   },
   {
