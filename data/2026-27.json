@@ -172,6 +172,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p001",
+   "team": "Texas Christian",
+   "game": 11,
+   "opp": "Memphis",
+   "result": "W 69-50",
+   "mp": 26,
+   "pts": 7,
+   "orb": 1,
+   "drb": 7,
+   "ast": 1,
+   "stl": 0,
+   "tov": 1,
+   "fg": 2,
+   "fga": 9,
+   "source": "scraper"
+  },
+  {
    "player_id": "p002",
    "team": "Connecticut",
    "game": 1,
@@ -611,6 +628,23 @@
    "tov": 0,
    "fg": 2,
    "fga": 8,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p005",
+   "team": "West Virginia",
+   "game": 9,
+   "opp": "Mount St. Mary's",
+   "result": "W 85-37",
+   "mp": 14,
+   "pts": 3,
+   "orb": 1,
+   "drb": 0,
+   "ast": 1,
+   "stl": 4,
+   "tov": 1,
+   "fg": 1,
+   "fga": 3,
    "source": "scraper"
   },
   {
@@ -1359,6 +1393,23 @@
    "tov": 1,
    "fg": 7,
    "fga": 8,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p015",
+   "team": "Denver",
+   "game": 8,
+   "opp": "Colorado",
+   "result": "L 62-66",
+   "mp": 26,
+   "pts": 3,
+   "orb": 2,
+   "drb": 0,
+   "ast": 3,
+   "stl": 0,
+   "tov": 4,
+   "fg": 1,
+   "fga": 3,
    "source": "scraper"
   },
   {
