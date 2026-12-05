@@ -648,6 +648,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p005",
+   "team": "West Virginia",
+   "game": 10,
+   "opp": "Harvard",
+   "result": "W 81-60",
+   "mp": 15,
+   "pts": 12,
+   "orb": 0,
+   "drb": 0,
+   "ast": 1,
+   "stl": 0,
+   "tov": 1,
+   "fg": 5,
+   "fga": 6,
+   "source": "scraper"
+  },
+  {
    "player_id": "p006",
    "team": "Illinois",
    "game": 1,
