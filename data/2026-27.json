@@ -818,6 +818,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p006",
+   "team": "Illinois",
+   "game": 8,
+   "opp": "Chicago State",
+   "result": "W 107-34",
+   "mp": 16,
+   "pts": 8,
+   "orb": 5,
+   "drb": 0,
+   "ast": 0,
+   "stl": 1,
+   "tov": 1,
+   "fg": 2,
+   "fga": 5,
+   "source": "scraper"
+  },
+  {
    "player_id": "p011",
    "team": "South Carolina",
    "game": 1,
@@ -1359,6 +1376,23 @@
    "tov": 1,
    "fg": 0,
    "fga": 0,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p014",
+   "team": "UMBC",
+   "game": 5,
+   "opp": "Coppin State",
+   "result": "W 79-52",
+   "mp": 4,
+   "pts": 0,
+   "orb": 0,
+   "drb": 1,
+   "ast": 0,
+   "stl": 0,
+   "tov": 3,
+   "fg": 0,
+   "fga": 1,
    "source": "scraper"
   },
   {
