@@ -1141,6 +1141,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p012",
+   "team": "Norfolk State",
+   "game": 11,
+   "opp": "Chowan",
+   "result": "W 74-45",
+   "mp": 25,
+   "pts": 13,
+   "orb": 0,
+   "drb": 1,
+   "ast": 0,
+   "stl": 2,
+   "tov": 2,
+   "fg": 5,
+   "fga": 8,
+   "source": "scraper"
+  },
+  {
    "player_id": "p013",
    "team": "Texas",
    "game": 1,
