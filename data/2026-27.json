@@ -206,6 +206,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p001",
+   "team": "Texas Christian",
+   "game": 13,
+   "opp": "UTSA",
+   "result": "W 65-48",
+   "mp": 30,
+   "pts": 23,
+   "orb": 2,
+   "drb": 5,
+   "ast": 0,
+   "stl": 0,
+   "tov": 2,
+   "fg": 9,
+   "fga": 14,
+   "source": "scraper"
+  },
+  {
    "player_id": "p002",
    "team": "Connecticut",
    "game": 1,
@@ -835,6 +852,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p006",
+   "team": "Illinois",
+   "game": 9,
+   "opp": "Missouri",
+   "result": "W 86-68",
+   "mp": 11,
+   "pts": 3,
+   "orb": 0,
+   "drb": 0,
+   "ast": 0,
+   "stl": 0,
+   "tov": 0,
+   "fg": 1,
+   "fga": 1,
+   "source": "scraper"
+  },
+  {
    "player_id": "p011",
    "team": "South Carolina",
    "game": 1,
@@ -1325,6 +1359,23 @@
    "tov": 0,
    "fg": 2,
    "fga": 2,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p013",
+   "team": "Texas",
+   "game": 11,
+   "opp": "Arkansas State",
+   "result": "W 104-42",
+   "mp": 17,
+   "pts": 10,
+   "orb": 3,
+   "drb": 5,
+   "ast": 3,
+   "stl": 1,
+   "tov": 1,
+   "fg": 5,
+   "fga": 9,
    "source": "scraper"
   },
   {
