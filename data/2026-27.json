@@ -342,6 +342,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p002",
+   "team": "Connecticut",
+   "game": 8,
+   "opp": "Tennessee",
+   "result": "W 86-78",
+   "mp": 2,
+   "pts": 0,
+   "orb": 0,
+   "drb": 0,
+   "ast": 0,
+   "stl": 0,
+   "tov": 0,
+   "fg": 0,
+   "fga": 1,
+   "source": "scraper"
+  },
+  {
    "player_id": "p003",
    "team": "Louisville",
    "game": 1,
@@ -716,6 +733,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p005",
+   "team": "West Virginia",
+   "game": 11,
+   "opp": "Villanova",
+   "result": "W 81-61",
+   "mp": 23,
+   "pts": 6,
+   "orb": 0,
+   "drb": 1,
+   "ast": 1,
+   "stl": 0,
+   "tov": 0,
+   "fg": 3,
+   "fga": 5,
+   "source": "scraper"
+  },
+  {
    "player_id": "p006",
    "team": "Illinois",
    "game": 1,
@@ -1001,6 +1035,23 @@
    "stl": 0,
    "tov": 1,
    "fg": 1,
+   "fga": 2,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p011",
+   "team": "South Carolina",
+   "game": 9,
+   "opp": "Wofford",
+   "result": "W 116-49",
+   "mp": 7,
+   "pts": 0,
+   "orb": 0,
+   "drb": 4,
+   "ast": 0,
+   "stl": 0,
+   "tov": 0,
+   "fg": 0,
    "fga": 2,
    "source": "scraper"
   },
@@ -1464,6 +1515,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p014",
+   "team": "UMBC",
+   "game": 6,
+   "opp": "Notre Dame (MD)",
+   "result": "W 89-38",
+   "mp": 10,
+   "pts": 2,
+   "orb": 1,
+   "drb": 0,
+   "ast": 0,
+   "stl": 1,
+   "tov": 0,
+   "fg": 0,
+   "fga": 5,
+   "source": "scraper"
+  },
+  {
    "player_id": "p015",
    "team": "Denver",
    "game": 1,
@@ -1665,6 +1733,23 @@
    "tov": 1,
    "fg": 0,
    "fga": 1,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p021",
+   "team": "Dartmouth",
+   "game": 3,
+   "opp": "Merrimack",
+   "result": "W 74-54",
+   "mp": 2,
+   "pts": 0,
+   "orb": 0,
+   "drb": 0,
+   "ast": 0,
+   "stl": 0,
+   "tov": 0,
+   "fg": 0,
+   "fga": 0,
    "source": "scraper"
   }
  ]
