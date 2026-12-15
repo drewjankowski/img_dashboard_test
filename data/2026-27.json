@@ -223,6 +223,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p001",
+   "team": "Texas Christian",
+   "game": 14,
+   "opp": "Penn State",
+   "result": "W 66-43",
+   "mp": 23,
+   "pts": 12,
+   "orb": 4,
+   "drb": 6,
+   "ast": 1,
+   "stl": 1,
+   "tov": 0,
+   "fg": 3,
+   "fga": 11,
+   "source": "scraper"
+  },
+  {
    "player_id": "p002",
    "team": "Connecticut",
    "game": 1,
@@ -560,6 +577,23 @@
    "tov": 0,
    "fg": 5,
    "fga": 7,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p003",
+   "team": "Louisville",
+   "game": 13,
+   "opp": "Miami (FL)",
+   "result": "W 77-61",
+   "mp": 5,
+   "pts": 0,
+   "orb": 0,
+   "drb": 1,
+   "ast": 0,
+   "stl": 0,
+   "tov": 0,
+   "fg": 0,
+   "fga": 2,
    "source": "scraper"
   },
   {
@@ -903,6 +937,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p006",
+   "team": "Illinois",
+   "game": 10,
+   "opp": "Evansville",
+   "result": "W 91-40",
+   "mp": 22,
+   "pts": 7,
+   "orb": 2,
+   "drb": 3,
+   "ast": 0,
+   "stl": 1,
+   "tov": 0,
+   "fg": 3,
+   "fga": 5,
+   "source": "scraper"
+  },
+  {
    "player_id": "p011",
    "team": "South Carolina",
    "game": 1,
@@ -1243,6 +1294,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p012",
+   "team": "Norfolk State",
+   "game": 12,
+   "opp": "Elon",
+   "result": "L 63-67",
+   "mp": 28,
+   "pts": 6,
+   "orb": 0,
+   "drb": 0,
+   "ast": 3,
+   "stl": 3,
+   "tov": 3,
+   "fg": 3,
+   "fga": 6,
+   "source": "scraper"
+  },
+  {
    "player_id": "p013",
    "team": "Texas",
    "game": 1,
@@ -1427,6 +1495,23 @@
    "tov": 1,
    "fg": 5,
    "fga": 9,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p013",
+   "team": "Texas",
+   "game": 12,
+   "opp": "Texas\u2013Rio Grande Valley",
+   "result": "W 102-51",
+   "mp": 16,
+   "pts": 8,
+   "orb": 0,
+   "drb": 1,
+   "ast": 1,
+   "stl": 1,
+   "tov": 2,
+   "fg": 2,
+   "fga": 2,
    "source": "scraper"
   },
   {
@@ -1699,6 +1784,23 @@
    "tov": 2,
    "fg": 0,
    "fga": 0,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p015",
+   "team": "Denver",
+   "game": 11,
+   "opp": "Cal State Fullerton",
+   "result": "W 58-53",
+   "mp": 12,
+   "pts": 0,
+   "orb": 1,
+   "drb": 0,
+   "ast": 1,
+   "stl": 0,
+   "tov": 0,
+   "fg": 0,
+   "fga": 2,
    "source": "scraper"
   },
   {
