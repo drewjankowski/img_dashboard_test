@@ -784,6 +784,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p005",
+   "team": "West Virginia",
+   "game": 12,
+   "opp": "Robert Morris",
+   "result": "W 84-52",
+   "mp": 18,
+   "pts": 1,
+   "orb": 0,
+   "drb": 1,
+   "ast": 2,
+   "stl": 0,
+   "tov": 1,
+   "fg": 0,
+   "fga": 4,
+   "source": "scraper"
+  },
+  {
    "player_id": "p006",
    "team": "Illinois",
    "game": 1,
@@ -1307,6 +1324,23 @@
    "stl": 3,
    "tov": 3,
    "fg": 3,
+   "fga": 6,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p012",
+   "team": "Norfolk State",
+   "game": 13,
+   "opp": "Ole Miss",
+   "result": "L 58-77",
+   "mp": 28,
+   "pts": 4,
+   "orb": 0,
+   "drb": 2,
+   "ast": 2,
+   "stl": 1,
+   "tov": 4,
+   "fg": 2,
    "fga": 6,
    "source": "scraper"
   },
