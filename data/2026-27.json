@@ -376,6 +376,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p002",
+   "team": "Connecticut",
+   "game": 9,
+   "opp": "Creighton",
+   "result": "W 85-52",
+   "mp": 7,
+   "pts": 5,
+   "orb": 1,
+   "drb": 2,
+   "ast": 0,
+   "stl": 0,
+   "tov": 1,
+   "fg": 1,
+   "fga": 2,
+   "source": "scraper"
+  },
+  {
    "player_id": "p003",
    "team": "Louisville",
    "game": 1,
@@ -1124,6 +1141,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p011",
+   "team": "South Carolina",
+   "game": 10,
+   "opp": "Albany (NY)",
+   "result": "W 111-50",
+   "mp": 6,
+   "pts": 0,
+   "orb": 1,
+   "drb": 1,
+   "ast": 0,
+   "stl": 0,
+   "tov": 1,
+   "fg": 0,
+   "fga": 2,
+   "source": "scraper"
+  },
+  {
    "player_id": "p012",
    "team": "Norfolk State",
    "game": 1,
@@ -1546,6 +1580,23 @@
    "tov": 2,
    "fg": 2,
    "fga": 2,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p013",
+   "team": "Texas",
+   "game": 13,
+   "opp": "Little Rock",
+   "result": "W 99-49",
+   "mp": 19,
+   "pts": 10,
+   "orb": 3,
+   "drb": 3,
+   "ast": 0,
+   "stl": 0,
+   "tov": 0,
+   "fg": 3,
+   "fga": 6,
    "source": "scraper"
   },
   {
