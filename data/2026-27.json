@@ -614,6 +614,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p003",
+   "team": "Louisville",
+   "game": 14,
+   "opp": "Northern Kentucky",
+   "result": "W 89-32",
+   "mp": 19,
+   "pts": 11,
+   "orb": 3,
+   "drb": 5,
+   "ast": 4,
+   "stl": 2,
+   "tov": 1,
+   "fg": 5,
+   "fga": 6,
+   "source": "scraper"
+  },
+  {
    "player_id": "p005",
    "team": "West Virginia",
    "game": 1,
@@ -1379,6 +1396,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p012",
+   "team": "Norfolk State",
+   "game": 14,
+   "opp": "Florida",
+   "result": "L 53-88",
+   "mp": 31,
+   "pts": 3,
+   "orb": 0,
+   "drb": 5,
+   "ast": 3,
+   "stl": 1,
+   "tov": 0,
+   "fg": 1,
+   "fga": 6,
+   "source": "scraper"
+  },
+  {
    "player_id": "p013",
    "team": "Texas",
    "game": 1,
@@ -1886,6 +1920,23 @@
    "tov": 0,
    "fg": 0,
    "fga": 2,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p015",
+   "team": "Denver",
+   "game": 12,
+   "opp": "Kansas City",
+   "result": "L 56-80",
+   "mp": 26,
+   "pts": 8,
+   "orb": 1,
+   "drb": 2,
+   "ast": 1,
+   "stl": 2,
+   "tov": 2,
+   "fg": 3,
+   "fga": 6,
    "source": "scraper"
   },
   {
