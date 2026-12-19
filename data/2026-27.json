@@ -1005,6 +1005,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p006",
+   "team": "Illinois",
+   "game": 11,
+   "opp": "Western Illinois",
+   "result": "W 85-43",
+   "mp": 21,
+   "pts": 10,
+   "orb": 2,
+   "drb": 1,
+   "ast": 0,
+   "stl": 0,
+   "tov": 1,
+   "fg": 5,
+   "fga": 7,
+   "source": "scraper"
+  },
+  {
    "player_id": "p011",
    "team": "South Carolina",
    "game": 1,
