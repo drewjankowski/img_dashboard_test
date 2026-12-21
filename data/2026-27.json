@@ -240,6 +240,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p001",
+   "team": "Texas Christian",
+   "game": 15,
+   "opp": "Cincinnati",
+   "result": "W 71-64",
+   "mp": 30,
+   "pts": 7,
+   "orb": 1,
+   "drb": 7,
+   "ast": 2,
+   "stl": 1,
+   "tov": 1,
+   "fg": 3,
+   "fga": 10,
+   "source": "scraper"
+  },
+  {
    "player_id": "p002",
    "team": "Connecticut",
    "game": 1,
@@ -390,6 +407,23 @@
    "tov": 1,
    "fg": 1,
    "fga": 2,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p002",
+   "team": "Connecticut",
+   "game": 10,
+   "opp": "Louisiana State",
+   "result": "L 73-83",
+   "mp": 7,
+   "pts": 6,
+   "orb": 1,
+   "drb": 2,
+   "ast": 0,
+   "stl": 1,
+   "tov": 1,
+   "fg": 2,
+   "fga": 3,
    "source": "scraper"
   },
   {
@@ -631,6 +665,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p003",
+   "team": "Louisville",
+   "game": 15,
+   "opp": "Clemson",
+   "result": "W 69-46",
+   "mp": 16,
+   "pts": 2,
+   "orb": 3,
+   "drb": 3,
+   "ast": 2,
+   "stl": 0,
+   "tov": 0,
+   "fg": 0,
+   "fga": 1,
+   "source": "scraper"
+  },
+  {
    "player_id": "p005",
    "team": "West Virginia",
    "game": 1,
@@ -835,6 +886,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p005",
+   "team": "West Virginia",
+   "game": 13,
+   "opp": "Central Florida",
+   "result": "W 79-68",
+   "mp": 27,
+   "pts": 7,
+   "orb": 1,
+   "drb": 1,
+   "ast": 3,
+   "stl": 1,
+   "tov": 2,
+   "fg": 3,
+   "fga": 5,
+   "source": "scraper"
+  },
+  {
    "player_id": "p006",
    "team": "Illinois",
    "game": 1,
@@ -1022,6 +1090,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p006",
+   "team": "Illinois",
+   "game": 12,
+   "opp": "Wright State",
+   "result": "W 73-51",
+   "mp": 23,
+   "pts": 9,
+   "orb": 2,
+   "drb": 2,
+   "ast": 1,
+   "stl": 0,
+   "tov": 2,
+   "fg": 4,
+   "fga": 8,
+   "source": "scraper"
+  },
+  {
    "player_id": "p011",
    "team": "South Carolina",
    "game": 1,
@@ -1189,6 +1274,23 @@
    "tov": 1,
    "fg": 0,
    "fga": 2,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p011",
+   "team": "South Carolina",
+   "game": 11,
+   "opp": "Notre Dame",
+   "result": "W 114-81",
+   "mp": 5,
+   "pts": 0,
+   "orb": 0,
+   "drb": 0,
+   "ast": 0,
+   "stl": 0,
+   "tov": 0,
+   "fg": 0,
+   "fga": 1,
    "source": "scraper"
   },
   {
@@ -1665,6 +1767,23 @@
    "tov": 1,
    "fg": 0,
    "fga": 2,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p013",
+   "team": "Texas",
+   "game": 15,
+   "opp": "UCLA",
+   "result": "W 63-52",
+   "mp": 29,
+   "pts": 8,
+   "orb": 3,
+   "drb": 1,
+   "ast": 0,
+   "stl": 2,
+   "tov": 0,
+   "fg": 4,
+   "fga": 6,
    "source": "scraper"
   },
   {
