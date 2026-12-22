@@ -1532,6 +1532,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p012",
+   "team": "Norfolk State",
+   "game": 15,
+   "opp": "North Carolina",
+   "result": "L 39-91",
+   "mp": 30,
+   "pts": 4,
+   "orb": 0,
+   "drb": 2,
+   "ast": 4,
+   "stl": 0,
+   "tov": 3,
+   "fg": 2,
+   "fga": 6,
+   "source": "scraper"
+  },
+  {
    "player_id": "p013",
    "team": "Texas",
    "game": 1,
