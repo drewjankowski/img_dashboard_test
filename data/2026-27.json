@@ -427,6 +427,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p002",
+   "team": "Connecticut",
+   "game": 11,
+   "opp": "Villanova",
+   "result": "W 99-79",
+   "mp": 2,
+   "pts": 2,
+   "orb": 0,
+   "drb": 0,
+   "ast": 1,
+   "stl": 0,
+   "tov": 0,
+   "fg": 1,
+   "fga": 3,
+   "source": "scraper"
+  },
+  {
    "player_id": "p003",
    "team": "Louisville",
    "game": 1,
@@ -1563,6 +1580,23 @@
    "tov": 3,
    "fg": 2,
    "fga": 6,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p012",
+   "team": "Norfolk State",
+   "game": 16,
+   "opp": "High Point",
+   "result": "W 57-55",
+   "mp": 39,
+   "pts": 8,
+   "orb": 0,
+   "drb": 2,
+   "ast": 5,
+   "stl": 0,
+   "tov": 3,
+   "fg": 3,
+   "fga": 10,
    "source": "scraper"
   },
   {
