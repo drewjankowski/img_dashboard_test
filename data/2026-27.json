@@ -1141,6 +1141,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p006",
+   "team": "Illinois",
+   "game": 14,
+   "opp": "Iowa",
+   "result": "L 61-85",
+   "mp": 18,
+   "pts": 6,
+   "orb": 0,
+   "drb": 3,
+   "ast": 0,
+   "stl": 1,
+   "tov": 2,
+   "fg": 3,
+   "fga": 5,
+   "source": "scraper"
+  },
+  {
    "player_id": "p011",
    "team": "South Carolina",
    "game": 1,
