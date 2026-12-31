@@ -257,6 +257,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p001",
+   "team": "Texas Christian",
+   "game": 16,
+   "opp": "Iowa State",
+   "result": "L 75-84 (2OT)",
+   "mp": 50,
+   "pts": 20,
+   "orb": 3,
+   "drb": 16,
+   "ast": 0,
+   "stl": 1,
+   "tov": 2,
+   "fg": 9,
+   "fga": 20,
+   "source": "scraper"
+  },
+  {
    "player_id": "p002",
    "team": "Connecticut",
    "game": 1,
@@ -916,6 +933,23 @@
    "stl": 1,
    "tov": 2,
    "fg": 3,
+   "fga": 5,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p005",
+   "team": "West Virginia",
+   "game": 14,
+   "opp": "Kansas",
+   "result": "W 77-68",
+   "mp": 17,
+   "pts": 2,
+   "orb": 1,
+   "drb": 1,
+   "ast": 2,
+   "stl": 2,
+   "tov": 0,
+   "fg": 1,
    "fga": 5,
    "source": "scraper"
   },
