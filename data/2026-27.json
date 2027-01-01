@@ -461,6 +461,23 @@
    "source": "scraper"
   },
   {
+   "player_id": "p002",
+   "team": "Connecticut",
+   "game": 12,
+   "opp": "Xavier",
+   "result": "W 94-44",
+   "mp": 10,
+   "pts": 3,
+   "orb": 1,
+   "drb": 0,
+   "ast": 2,
+   "stl": 1,
+   "tov": 0,
+   "fg": 1,
+   "fga": 3,
+   "source": "scraper"
+  },
+  {
    "player_id": "p003",
    "team": "Louisville",
    "game": 1,
@@ -713,6 +730,23 @@
    "tov": 0,
    "fg": 0,
    "fga": 1,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p003",
+   "team": "Louisville",
+   "game": 16,
+   "opp": "Boston College",
+   "result": "W 78-59",
+   "mp": 4,
+   "pts": 0,
+   "orb": 0,
+   "drb": 0,
+   "ast": 0,
+   "stl": 0,
+   "tov": 0,
+   "fg": 0,
+   "fga": 0,
    "source": "scraper"
   },
   {
@@ -1954,6 +1988,23 @@
    "tov": 0,
    "fg": 1,
    "fga": 2,
+   "source": "scraper"
+  },
+  {
+   "player_id": "p013",
+   "team": "Texas",
+   "game": 17,
+   "opp": "Georgia",
+   "result": "W 70-50",
+   "mp": 11,
+   "pts": 0,
+   "orb": 0,
+   "drb": 3,
+   "ast": 0,
+   "stl": 0,
+   "tov": 2,
+   "fg": 0,
+   "fga": 0,
    "source": "scraper"
   },
   {
